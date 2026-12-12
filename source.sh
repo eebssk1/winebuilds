@@ -2,11 +2,11 @@
 
 P=$PWD
 
-BASE_VER="11.22"
+BASE_VER="11.23"
 
 VER="wine-$BASE_VER"
-MIMALLOC_VER="v3.6.1"
-MIMALLOC_SHA256="7321fbe8e3d2bb447cba127603c44450db0d8ef35e8240bb4a56a7455eba0a68"
+MIMALLOC_VER="v3.7.2"
+MIMALLOC_SHA256="8be39ceb19198426d24cb9acaa42a79059c6e2d61098836e83e331bf99b3d696"
 wget https://dl.winehq.org/wine/source/11.x/${VER}.tar.xz || exit 128
 tar --xz -xf ${VER}.tar.xz || exit 128
 rm -rf ${VER}.tar.xz
