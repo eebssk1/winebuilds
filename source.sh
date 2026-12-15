@@ -23,6 +23,10 @@ pushd wine-staging
 popd
 rm -rf wine-staging
 echo "VER=${VER}" >> "$GITHUB_ENV"
+
+wget https://github.com/eebssk1/debian-kernel-build/releases/download/7.3.8-gcc/linux-libc-dev_7.3.8-1_amd64.deb || exit 128
+dpkg -i ./linux-libc-dev_7.3.8-1_amd64.deb || exit 128
+
 exit 0
 
 
